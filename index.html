@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestro Viaje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Mensaje PC -->
+  <div class="pc-only-message">
+    <div class="pc-box">
+      <h2>Esta experiencia fue pensada para PC 💻</h2>
+      <p>Ábrela en una computadora para verla como debe ser.</p>
+    </div>
+  </div>
+
+  <!-- Música -->
+  <audio id="bgMusic" loop>
+    <source src="assets/music/Manuel Medrano - Donde Nadie Pueda Ir.mp3" type="audio/mpeg">
+  </audio>
+
+  <main id="app">
+    <!-- INTRO -->
+    <section class="scene active" id="introScene">
+      <div class="stars"></div>
+      <div class="twinkles"></div>
+
+      <div class="intro-content">
+        <div class="intro-rocket-wrap">
+          <img src="assets/img/cohete.gif" alt="Cohete" class="intro-rocket" />
+        </div>
+
+        <h1 class="intro-title">Tengo algo importante que mostrarte...</h1>
+        <p class="intro-subtitle">¿Quieres empezar este viaje conmigo?</p>
+
+        <div class="intro-buttons">
+          <button id="startJourneyBtn" class="main-btn">Iniciar viaje</button>
+          <button id="musicBtn" class="secondary-btn">Reproducir música</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANSICIÓN -->
+    <section class="scene" id="travelScene">
+      <div class="travel-stars layer-1"></div>
+      <div class="travel-stars layer-2"></div>
+      <div class="travel-stars layer-3"></div>
+
+      <img src="assets/img/cohete.gif" alt="Cohete viajando" class="travel-rocket" id="travelRocket" />
+      <div class="travel-glow"></div>
+      <p class="travel-text">Viajando hacia un lugar especial...</p>
+    </section>
+
+    <!-- PLANETA 1 -->
+    <section class="scene planet-scene" id="planet1Scene">
+      <div class="stars"></div>
+      <div class="twinkles"></div>
+      <div class="shooting-star"></div>
+
+      <div class="planet-1-glow"></div>
+
+      <img src="assets/img/cohete.gif" alt="Cohete" class="scene-rocket clickable" id="nextFromPlanet1" />
+
+      <div class="planet planet-1"></div>
+
+      <div class="planet-sticker">
+  <img src="assets/img/1.jpeg" alt="sticker">
+</div>
+      <div class="planet-text-box">
+        <h2 class="planet-name">Donde todo empezó</h2>
+        <p id="planet1Typing" class="typing-text"></p>
+        <p class="click-hint" id="planet1Hint">Haz clic en el cohete para seguir viajando...</p>
+        
+      </div>
+    </section>
+
+    <!-- PLANETA 2 -->
+<section class="scene planet-scene" id="planet2Scene">
+  <div class="stars"></div>
+  <div class="twinkles"></div>
+
+  <!-- Cohete -->
+  <img src="assets/img/cohete.gif" class="scene-rocket clickable" id="nextFromPlanet2" />
+
+  <!-- Planeta (imagen) -->
+  <div class="planet planet-2"></div>
+
+      <div class="planet-sticker">
+  <img src="assets/img/tuyyo.jpg" alt="sticker">
+</div>
+  <!-- Texto -->
+  <div class="planet-text-box">
+    <h2 class="planet-name">Nuestro mundo</h2>
+    <p id="planet2Typing" class="typing-text"></p>
+    <p class="click-hint" id="planet2Hint">Sigamos viajando...</p>
+  </div>
+</section>
+
+<!-- PLANETA 3 -->
+<section class="scene planet-scene planet-scene-3" id="planet3Scene">
+  <div class="stars"></div>
+  <div class="twinkles"></div>
+
+  <img src="assets/img/cohete.gif" alt="Cohete" class="scene-rocket clickable" id="nextFromPlanet3" />
+
+  <div class="planet planet-3"></div>
+  <div class="planet-3-glow"></div>
+
+  <div class="planet-sticker">
+  <img src="assets/img/losiento.jpg" alt="sticker">
+</div>
+  <div class="planet-text-box planet-text-box-3">
+    <h2 class="planet-name">Lo que no supe decir</h2>
+    <p id="planet3Typing" class="typing-text"></p>
+    <p class="click-hint" id="planet3Hint">Quiero mostrarte algo más...</p>
+  </div>
+</section>
+
+<!-- PLANETA 4 -->
+<section class="scene planet-scene planet-scene-4" id="planet4Scene">
+  <div class="stars"></div>
+  <div class="twinkles"></div>
+
+  <img src="assets/img/cohete.gif" alt="Cohete" class="scene-rocket clickable" id="nextFromPlanet4" />
+
+  <div class="planet planet-4"></div>
+  <div class="planet-4-glow"></div>
+
+
+  <div class="planet-sticker">
+  <img src="assets/img/olaa.jpg" alt="sticker">
+</div>
+
+  <div class="planet-text-box planet-text-box-4">
+    <h2 class="planet-name">Lo que quiero contigo</h2>
+    <p id="planet4Typing" class="typing-text"></p>
+    <p class="click-hint" id="planet4Hint">Ya casi llegamos...</p>
+  </div>
+</section>
+
+<!-- PLANETA 5 EXTERIOR -->
+<section class="scene planet-scene planet-scene-5" id="planet5Scene">
+  <div class="stars"></div>
+  <div class="twinkles"></div>
+
+  <img src="assets/img/cohete.gif" alt="Cohete" class="scene-rocket" id="rocketPlanet5" />
+
+  <div class="planet planet-5 clickable-planet" id="enterPlanet5"></div>
+  <div class="planet-5-glow"></div>
+
+  <div class="planet-sticker">
+  <img src="assets/img/tus ojitos.jpg" alt="sticker">
+</div>
+
+  <div class="planet-text-box planet-text-box-5">
+    <h2 class="planet-name">El planeta especial</h2>
+    <p id="planet5Typing" class="typing-text"></p>
+    <p class="click-hint show" id="planet5Hint">Toca el planeta para entrar...</p>
+  </div>
+</section>
+
+<!-- ENTRADA AL PLANETA -->
+<section class="scene enter-scene" id="enterScene">
+  <div class="enter-bg"></div>
+  <img src="assets/img/cohete.gif" alt="Cohete entrando" class="enter-rocket" />
+</section>
+
+<!-- MUNDO FINAL -->
+<section class="scene final-world-scene" id="finalWorldScene">
+  <div class="final-overlay"></div>
+
+  <div class="final-content">
+    <h2 class="final-title">Hay algo que quiero decirte...</h2>
+    <p id="finalTyping" class="final-typing"></p>
+
+    <a id="whatsappBtn" class="whatsapp-btn" href="#" target="_blank">
+      Responder por WhatsApp 
+    </a>
+  <div class="final-effects">
+  <span class="petal p1"></span>
+  <span class="petal p2"></span>
+  <span class="petal p3"></span>
+  <span class="petal p4"></span>
+  <span class="petal p5"></span>
+  <span class="spark s1"></span>
+  <span class="spark s2"></span>
+  <span class="spark s3"></span>
+  <span class="spark s4"></span>
+</div>
+</section>
+  <script src="script.js"></script>
+</body>
+</html>
